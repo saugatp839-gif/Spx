@@ -17,19 +17,6 @@ DATABASE_URL = "https://tempmail-57378-default-rtdb.firebaseio.com"
 #
 # Example format (replace with your real downloaded JSON):
 # SERVICE_ACCOUNT_JSON = r'''{
-#   "type": "service_account",
-#   "project_id": "your-project-id",
-#   "private_key_id": "...",
-#   "private_key": "-----BEGIN PRIVATE KEY-----\\n...\\n-----END PRIVATE KEY-----\\n",
-#   "client_email": "...",
-#   "client_id": "...",
-#   "token_uri": "https://oauth2.googleapis.com/token"
-# }'''
-#
-# Do NOT paste the Firebase Web API key here. This must be the private
-# service-account JSON from Firebase Console > Project settings >
-# Service accounts > Generate new private key.
-SERVICE_ACCOUNT_JSON = "{
   "type": "service_account",
   "project_id": "tempmail-57378",
   "private_key_id": "cf38d964b66ad2be3e3cbfe0fdf2bec1ee72f88a",
@@ -41,9 +28,12 @@ SERVICE_ACCOUNT_JSON = "{
   "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
   "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40tempmail-57378.iam.gserviceaccount.com",
   "universe_domain": "googleapis.com"
-}"  
-
-# Paste the complete service-account JSON here as a Python triple-quoted string.
+}'''
+#
+# Do NOT paste the Firebase Web API key here. This must be the private
+# service-account JSON from Firebase Console > Project settings >
+# Service accounts > Generate new private key.
+SERVICE_ACCOUNT_JSON = ""  # Paste the complete service-account JSON here as a Python triple-quoted string.
 
 # ---------------------------------------------------------------------------
 
