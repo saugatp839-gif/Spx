@@ -41,7 +41,9 @@ SERVICE_ACCOUNT_JSON = "{
   "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
   "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40tempmail-57378.iam.gserviceaccount.com",
   "universe_domain": "googleapis.com"
-}"  # Paste the complete service-account JSON here as a Python triple-quoted string.
+}"  
+
+# Paste the complete service-account JSON here as a Python triple-quoted string.
 
 # ---------------------------------------------------------------------------
 
